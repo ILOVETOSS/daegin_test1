@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_height="match_parent">
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/black"
+        app:contentInsetStart="0dp"
+        app:contentInsetStartWithNavigation="0dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+        <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="40dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:scaleType="centerInside"
+        android:src="@drawable/images" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Sign Up"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:paddingStart="30dp"
+        android:text="Your information,"
+        android:textStyle="bold"
+        android:textSize="35dp"/>
+    <EditText
+        android:id="@+id/UserId"
+        android:layout_marginTop="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginHorizontal="40dp"
+        android:hint="UserId"
+        android:drawableStart="@drawable/ic_user"
+        android:drawablePadding="15dp"/>
+    <EditText
+        android:id="@+id/Username"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginHorizontal="40dp"
+        android:hint="UserId"
+        android:drawableStart="@drawable/ic_user"
+        android:drawablePadding="15dp"/>
+    <EditText
+        android:id="@+id/Userpassword"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginHorizontal="40dp"
+        android:hint="Password"
+        android:drawableStart="@drawable/ic_password"
+        android:drawablePadding="15dp"/>
+    <EditText
+        android:id="@+id/confirmpassword"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginHorizontal="40dp"
+        android:hint="Confirm Password"
+        android:drawableStart="@drawable/ic_conpassord"
+        android:drawablePadding="15dp"/>
+
+    <Button
+        android:id="@+id/btnSignup"
+        android:layout_marginTop="25dp"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="30dp"
+        android:backgroundTint="@color/black"
+        android:text="Sign up"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnSignin"
+        android:layout_marginTop="25dp"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="60dp"
+        android:backgroundTint="@color/white"
+        android:text="Sign In"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/passwordReset"
+        android:layout_marginTop="25dp"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="60dp"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/white"
+        android:text="Password Reset"
+        android:layout_height="wrap_content"/>
+
+
+</LinearLayout>
